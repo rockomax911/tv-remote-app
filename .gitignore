@@ -1,0 +1,22 @@
+# The signing key. Never publish this.
+android/signing/
+*.jks
+password
+
+*.apk
+build/
+.gradle/
+.kotlin/
+local.properties
+
+# The first versions of the app, a web page and a small Android wrapper, and pictures of designs
+/android/
+/old/
+/fonts/
+/*.png
+/native/*.png
+/*.js
+/*.css
+/index.html
+/manifest.webmanifest
+/dev-server.py
